@@ -1,0 +1,12 @@
+[project]
+name = "srp-mcp-server-dhan-yt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pytest>=7.0.0",
+    "pytest-cov>=3.0.0",
+    "requests>=2.28.0",
+]
